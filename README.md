@@ -1,9 +1,16 @@
-# IELTS 7.5 学习平台
+# IELTS 7.5
 
-8 周从 B2 冲刺雅思 7.5。**网页 + 安卓 App**,进度云同步,每日任务型学习。
+An eight-week IELTS practice plan for web and Android. Each day combines vocabulary review with listening, reading, writing, and speaking. Spaced repetition schedules vocabulary practice, and Firebase keeps signed-in users’ progress in sync.
 
-🌐 **网页**:https://ielts75.vercel.app
-📱 **安卓**:`bash build_apk.sh` 生成 APK 侧载安装
+[Open the web app](https://ielts75.vercel.app) · [Lesson pack format](docs/lesson-pack-format.md) · [Android build](build_apk.sh)
+
+## How lessons reach learners
+
+The web app loads lesson packs from its own origin. The Android app bundles lessons and can fetch new packs from Cloudflare Pages or import a local JSON file. New course material can reach existing installations without an APK rebuild.
+
+## 中文说明
+
+八周雅思备考计划，目标分数为 7.5。网页版和 Android 应用支持每日任务、单词复习和学习进度同步。
 
 ## 功能
 - 🗂️ 单词 SRS 闪卡(342 词,C1–C2,云端英音 MP3 发音)
@@ -37,5 +44,3 @@ node tools/gen_audio.mjs
 # 打包安卓
 bash build_apk.sh
 ```
-
-<!-- redeploy: enable VERTEX_SA_KEY for /api/gemini -->
